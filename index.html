@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Product Store</h1>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search product...">
+        <button id="lowToHigh">Price <i class="fa-solid fa-arrow-up"></i></button>
+        <button id="highToLow">Price <i class="fa-solid fa-arrow-trend-down"></i></button>
+        <select id="category-Filter">
+            <option value="all">All categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Accessories">Accessories</option>
+        </select>
+    </div>
+
+    <h2>Products</h2>
+    <div id="product-container" class="product-container"></div>
+
+    <hr>
+
+    <h2>Cart (<span id="cartCount">0</span>)</h2>
+    <div id="cart-container"></div>
+    <h3>Total: $<span id="totalPrice">0</span></h3>
+
+    <script src="array.js"></script>
+</body>
+</html>
